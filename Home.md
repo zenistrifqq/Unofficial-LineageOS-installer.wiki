@@ -1,0 +1,2 @@
+Welcome to the Unofficial LineageOS installer wiki!  
+Please keep in mind that in the current stage of the project, there is **NO** support currently being provided as the program currently does not function.
